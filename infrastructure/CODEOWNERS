@@ -1,0 +1,13 @@
+# Global owners
+* @eage/infrastructure-team
+
+# Terraform
+/terraform/ @terraform-lead
+/terraform/environments/prod/ @infrastructure-lead @devops-manager
+
+# Supabase
+/supabase/ @database-engineer
+/supabase/migrations/ @database-engineer @infrastructure-team
+
+# CI/CD
+/.github/workflows/ @devops-lead

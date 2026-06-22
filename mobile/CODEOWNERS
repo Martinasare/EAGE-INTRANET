@@ -1,0 +1,17 @@
+# Global owners
+* @eage/mobile-team
+
+# Feature-specific
+/lib/features/auth/ @mobile-auth-lead
+/lib/features/announcements/ @mobile-features-lead
+/lib/features/documents/ @mobile-features-lead
+
+# Config
+/lib/config/ @devops-team
+/.github/workflows/ @devops-team
+
+# Tests
+/test/ @qa-lead
+
+# Documentation
+/docs/ @tech-lead

@@ -1,0 +1,45 @@
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Dependencies (each folder has its own)
+node_modules/
+.pub-cache/
+.packages
+
+# Build artifacts
+dist/
+build/
+.gradle
+android/.gradle
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+crash.log
+override.tf
+*_override.tf
+
+# Temporary files
+*.bak
+*.backup
+*.tmp

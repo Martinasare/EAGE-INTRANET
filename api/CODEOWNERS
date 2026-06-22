@@ -1,0 +1,15 @@
+# Global owners
+* @eage/api-team
+
+# Module-specific
+/src/auth/ @api-auth-lead
+/src/users/ @api-backend-lead
+/src/announcements/ @api-backend-lead
+/src/database/ @database-engineer
+
+# Config
+/src/config/ @devops-team
+/.github/workflows/ @devops-team
+
+# Tests
+/test/ @qa-lead
